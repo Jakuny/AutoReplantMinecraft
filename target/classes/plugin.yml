@@ -1,0 +1,22 @@
+name: AutoReplant
+version: '1.0-SNAPSHOT'
+main: com.Jakuny.autoReplant.AutoReplant
+api-version: '1.21'
+prefix: AutoReplant
+authors: [ Jakuny ]
+description: >
+  AutoReplant is a quality-of-life Minecraft plugin tailored for farmers. 
+  It allows players to harvest fully grown crops (wheat, carrots, and potatoes) 
+  simply by left-clicking them. Instead of manually breaking the block, 
+  picking up the loot, and aiming to plant a new seed, the plugin does the work for you. 
+  It automatically collects the harvested items directly into the player's inventory 
+  and instantly replants the crop using a seed from their inventory. 
+  Players can freely toggle this feature for themselves using the /autoreplant command.
+
+commands:
+  autoreplant:
+    description: "Toggle auto-replant / Вкл/выкл автопосадку / Activar o desactivar la auto-replantación"
+    usage: /autoreplant
+    aliases:
+      - ar
+      - autoplant

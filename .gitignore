@@ -1,0 +1,15 @@
+# IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.iws
+
+# Maven
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# Прочее
+.DS_Store
